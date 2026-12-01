@@ -459,3 +459,317 @@
     color: gray;
     font-size: 20px;
 }
+
+
+.section6 {
+    background-color: #141B41;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.section6-box {
+    width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 200px 1fr 220px;
+    align-items: center;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.menu {
+    text-align: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #E9ECF5;
+
+    font-size: 18px;
+
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.footer-btn {
+    text-align: right;
+    cursor: pointer;
+}
+
+.footer-btn button {
+    width: 180px;
+    height: 55px;
+    cursor: pointer;
+    background-color: #141B41;
+    color: white;
+
+    border: 1px solid #7f88b8;
+    border-radius: 8px;
+
+    font-size: 18px;
+}
+
+
+
+@media (max-width:550px){
+
+    
+
+    .header{
+        width:100%;
+        padding:20px;
+    }
+
+    .header__text{
+        display:none;
+    }
+
+    .header__button{
+        display:none;
+    }
+
+    .header__vector{
+        display: block;
+        width:30px;
+        height:30px;
+        margin-top:10px;
+    }
+    .tel{
+        align-items:center;
+        justify-content:center;
+        display: block;
+        padding-top:50px;
+        padding-bottom:50px;
+    }
+
+    .rost1__img{
+        display:none;
+    }
+    
+    
+
+    .section1{
+        display:block;
+        text-align:center;
+    }
+
+    .chap1{
+        width:100%;
+        padding-top:30px;
+    }
+
+    .chap1 h2{
+        font-size:35px;
+        line-height:50px;
+    }
+
+    .chap1 p{
+        font-size:20px;
+        line-height:30px;
+    }
+
+    .rost1{
+        width:100%;
+        height:auto;
+        margin:auto;
+    }
+
+    .rost1__img{
+        width:280px;
+    }
+
+    .section2{
+        padding-top:30px;
+        padding-bottom:30px;
+        flex-direction:column-reverse;
+    }
+
+    .container{
+        width:90%;
+    }
+
+    .quick-left{
+        padding-bottom:500px;
+        width:100%;
+        display:block;
+    }
+
+    .quick-right{
+        width:100%;
+        display:block;
+        text-align:center;
+        padding-top:20px;
+    }
+
+    .quick-right h2{
+        font-size:32px;
+    }
+
+    .map-bg{
+        width:100%;
+        height:auto;
+        background-size:100%;
+    }
+
+    .phone-image{
+        display:none;
+    }
+    
+
+
+    .step{
+        margin-bottom:40px;
+    }
+
+    .text-box{
+        width:100%;
+        margin-left:0;
+        margin-top:15px;
+    }
+
+    .icon-box{
+        margin:auto;
+    }
+
+    
+
+    .section3-text{
+        width:100%;
+        font-size:16px;
+    }
+
+    .section3-cards{
+        grid-template-columns:auto;
+    }
+
+    .section3-card{
+        width:270px;
+        margin:auto;
+    }
+
+    
+
+    .section4{
+        padding-top:50px;
+        padding-bottom:50px;
+    }
+
+    .section4-box{
+        width:90%;
+        height:auto;
+
+        grid-template-columns:auto;
+    }
+
+    .section4-left{
+        padding:30px;
+        text-align:center;
+    }
+
+    .section4-left h2{
+        font-size:35px;
+    }
+
+    .section4-left p{
+        width:100%;
+    }
+
+    .stores{
+        display:grid;
+        grid-template-columns:auto;
+        gap:15px;
+        justify-content:center;
+    }
+
+    .store{
+        margin:auto;
+    }
+
+    .section4-right{
+        position:static;
+    }
+
+    .phones{
+        position:static;
+        margin:auto;
+        text-align:center;
+    }
+
+    .phones img{
+        width:300px;
+    }
+
+
+
+    .section5{
+        padding-top:60px;
+        padding-bottom:60px;
+    }
+
+    .section5-top{
+        display:block;
+    }
+
+    .section5-text h2{
+        font-size:32px;
+        text-align:center;
+    }
+
+    .section5-text p{
+        width:100%;
+        text-align:center;
+        font-size:18px;
+        line-height:30px;
+    }
+
+    .section5-buttons{
+        padding-top:30px;
+        text-align:center;
+    }
+
+    .section5-profile{
+        display:block;
+        text-align:center;
+    }
+
+    .profile-img{
+        margin:auto;
+        margin-bottom:15px;
+    }
+
+    .profile-text h3{
+        font-size:26px;
+    }
+
+    .profile-text p{
+        font-size:18px;
+    }
+
+    
+
+    .section6-box{
+        width:100%;
+        display:block;
+        text-align:center;
+    }
+
+    .logo h2{
+        margin-bottom:25px;
+        font-size:35px;
+    }
+
+    .menu a{
+        display:block;
+        margin-bottom:20px;
+    }
+
+    .footer-btn{
+        text-align:center;
+        margin-top:25px;
+    }
+}
