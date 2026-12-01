@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.header__img{
+    margin-top: 10px;
+    height: 25px;
+    width: auto;
+    align-items: center;
+}
+.header__text{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    color:#72727E;
+    font-size: 18px;
+}
+.header__button{
+    width: 170px;
+    height: 50px;
+    background-color:#E9ECF5;
+    color: #446DF6;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+
+}
