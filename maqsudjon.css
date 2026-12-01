@@ -93,3 +93,100 @@
 .kabud{
     display: none;
 }
+.tel{
+    display: none;
+}
+
+
+.section2 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+
+
+.quick-left {
+    width: 50%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.map-bg {
+    width: 500px;
+    height: 550px;
+    background-image: url("./maqsudjon img/map.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.phone-image {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+}
+
+.phone-image img {
+    width: 400px;
+}
+
+
+
+.quick-right {
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 50px;
+}
+
+.quick-right h2 {
+    font-size: 40px;
+    color: #141B41;
+    margin-bottom: 40px;
+}
+
+.step {
+    margin-bottom: 30px;
+}
+
+
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #F5F7FF;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 60px;
+
+    display: inline-block;
+    vertical-align: top;
+}
+
+.icon-box img {
+    width: 25px;
+}
+
+
+
+.text-box {
+    width: 450px;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.text-box h3 {
+    font-size: 26px;
+    color: #1D2554;
+    margin-bottom: 10px;
+}
+
+.text-box p {
+    font-size: 18px;
+    color: gray;
+}
