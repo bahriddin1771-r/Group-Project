@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "DM Sans", sans-serif;
+}
+header {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.txt1 {
+    display: flex;
+    gap: 50px;
+}
+.txt1 p {
+    font-size: 16px;
+    font-weight: 400;
+}
+header button {
+    padding: 10px 20px;
+    background-color: #24AB70;
+    color: white;
+    border-radius: 50px;
+    border: none;
+}

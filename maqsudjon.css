@@ -35,3 +35,61 @@
     font-size: 16px;
 
 }
+
+.section1{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.kabud{
+     color: #446DF6;
+}
+.rost1{
+    max-width: 1200px;
+    margin: auto;
+    margin-left: -100px;
+    width: 450px;
+    height: 730px;
+}
+.chap1{
+    width: 500px;
+    height: 350px;
+    padding-top: 100px
+}
+.chap1 h2{
+    font-size: 40px;
+    font-weight: 500;
+    padding-bottom: 50px;
+    line-height: 125%;
+    font-family: GT Eesti Pro Display;
+}
+.chap1 p{
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 150%;
+    padding-bottom: 20px;
+    font-family: GT Eesti Pro Display;
+    color: #72727E;
+    padding-bottom: 50px;
+}
+.chap1 button{
+    width: 240px;
+    height: 60px;
+    background-color: #446DF6;
+    color: #E9ECF5;
+    border: 2px solid #fff;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.xatak{
+    display: none;
+}
+.header__vector{
+    display: none;
+}
+.kabud{
+    display: none;
+}
