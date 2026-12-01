@@ -141,7 +141,7 @@
     width: 45%;
     display: inline-block;
     vertical-align: top;
-    padding-top: 50px;
+    padding-top: 60px;
 }
 
 .quick-right h2 {
@@ -187,6 +187,88 @@
 }
 
 .text-box p {
-    font-size: 18px;
+    font-size: 17px;
     color: gray;
+}
+
+
+
+
+.section3 {
+    background-color: #f8f8f8;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section3 h2 {
+    font-size: 32px;
+    font-weight: 600;
+    font-family: 'GT Eesti Pro Display', sans-serif;
+    color: #141B41;
+    margin-bottom: 25px;
+}
+
+.section3-text {
+    width: 750px;
+    margin: auto;
+    color: #72727E;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.section3-cards {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+
+    gap: 20px;
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.section3-card {
+    background-color: white;
+    border-radius: 12px;
+    color: #141B41;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.section3-icon {
+    width: 65px;
+    height: 65px;
+
+    background-color: #f4f6ff;
+
+    border-radius: 10px;
+
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.section3-icon img {
+    width: 30px;
+    margin-top: 17px;
+}
+
+.section3-card p {
+    color: #141B41;
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.section3-btn {
+    width: 240px;
+    height: 60px;
+    cursor: pointer;
+    background-color: #446DF6;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 18px;
 }
