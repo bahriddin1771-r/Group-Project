@@ -355,3 +355,107 @@
 .phones img {
     width: 550px;
 }
+
+
+
+
+.section5 {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.section5-top {
+    display: grid;
+    grid-template-columns: 800px 200px;
+    justify-content: space-between;
+}
+
+.section5-text h2 {
+    font-size: 50px;
+    color: #1D2554;
+
+    margin-bottom: 30px;
+}
+
+.section5-text p {
+    width: 700px;
+
+    color: gray;
+
+    line-height: 35px;
+    font-size: 20px;
+}
+
+.section5-buttons {
+    padding-top: 80px;
+}
+
+.btn-left {
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #f1f1f5;
+
+    font-size: 25px;
+
+    margin-right: 15px;
+}
+
+.btn-right {
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #4c6fff;
+    color: white;
+
+    font-size: 25px;
+}
+
+.section5 hr {
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    border: 1px solid #eeeeee;
+}
+
+.section5-profile {
+    display: grid;
+    grid-template-columns: 80px 200px;
+    gap: 25px;
+}
+
+
+
+.profile-img {
+    width: 80px;
+    height: 80px;
+
+    background-color: #e8e8e8;
+
+    border-radius: 50%;
+}
+
+.profile-img img {
+    width: 80px;
+    height: 80px;
+
+    border-radius: 50%;
+}
+
+.profile-text h3 {
+    color: #1D2554;
+    font-size: 32px;
+
+    margin-bottom: 5px;
+}
+
+.profile-text p {
+    color: gray;
+    font-size: 20px;
+}
