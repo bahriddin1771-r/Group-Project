@@ -7,7 +7,8 @@
 header{
     display: flex;
     justify-content: space-between;
-    margin: auto;
+    margin-left: 40px;
+    margin-right: 40px;
     align-items: center;
     margin-top: 10px;
 }
@@ -229,4 +230,46 @@ header button p{
     border-left: 1px solid #ddd;
     padding-left: 15px;
     font-size: 17px;
+}
+
+.section3{
+    display: flex;
+    gap: 70px;
+    background-color: #F4FBF8;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 40px;
+}
+
+.div19 {
+    display: flex;
+    align-items: center;
+    
+}
+
+.div19 h1 {
+    font-size: 40px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.div19 p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #555555;
+    margin-bottom: 25px;
+}
+
+.div19 button {
+    background-color: #25a878;
+    border: none;
+    border-radius: 30px;
+    margin-top: 15px;
+    padding: 16px 32px;
+}
+.div19 button span{
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
 }
