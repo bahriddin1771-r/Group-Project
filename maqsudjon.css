@@ -35,3 +35,741 @@
     font-size: 16px;
 
 }
+
+.section1{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+.kabud{
+     color: #446DF6;
+}
+.rost1{
+    max-width: 1200px;
+    margin: auto;
+    margin-left: -100px;
+    width: 450px;
+    height: 730px;
+}
+.chap1{
+    width: 500px;
+    height: 350px;
+    padding-top: 100px
+}
+.chap1 h2{
+    font-size: 40px;
+    font-weight: 500;
+    padding-bottom: 50px;
+    line-height: 125%;
+    font-family: GT Eesti Pro Display;
+}
+.chap1 p{
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 150%;
+    padding-bottom: 20px;
+    font-family: GT Eesti Pro Display;
+    color: #72727E;
+    padding-bottom: 50px;
+}
+.chap1 button{
+    width: 240px;
+    height: 60px;
+    background-color: #446DF6;
+    color: #E9ECF5;
+    border: 2px solid #fff;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.xatak{
+    display: none;
+}
+.header__vector{
+    display: none;
+}
+.kabud{
+    display: none;
+}
+.tel{
+    display: none;
+}
+
+
+.section2 {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.container {
+    width: 1200px;
+    margin: auto;
+}
+
+
+
+.quick-left {
+    width: 50%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.map-bg {
+    width: 500px;
+    height: 550px;
+    background-image: url("./maqsudjon img/map.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.phone-image {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+}
+
+.phone-image img {
+    width: 400px;
+}
+
+
+
+.quick-right {
+    width: 45%;
+    display: inline-block;
+    vertical-align: top;
+    padding-top: 60px;
+}
+
+.quick-right h2 {
+    font-size: 40px;
+    color: #141B41;
+    margin-bottom: 40px;
+}
+
+.step {
+    margin-bottom: 30px;
+}
+
+
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #F5F7FF;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 60px;
+
+    display: inline-block;
+    vertical-align: top;
+}
+
+.icon-box img {
+    width: 25px;
+}
+
+
+
+.text-box {
+    width: 450px;
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.text-box h3 {
+    font-size: 26px;
+    color: #1D2554;
+    margin-bottom: 10px;
+}
+
+.text-box p {
+    font-size: 17px;
+    color: gray;
+}
+
+
+
+
+.section3 {
+    background-color: #f8f8f8;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.section3 h2 {
+    font-size: 32px;
+    font-weight: 600;
+    font-family: 'GT Eesti Pro Display', sans-serif;
+    color: #141B41;
+    margin-bottom: 25px;
+}
+
+.section3-text {
+    width: 750px;
+    margin: auto;
+    color: #72727E;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.section3-cards {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+
+    gap: 20px;
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.section3-card {
+    background-color: white;
+    border-radius: 12px;
+    color: #141B41;
+    padding-top: 35px;
+    padding-bottom: 35px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.section3-icon {
+    width: 65px;
+    height: 65px;
+
+    background-color: #f4f6ff;
+
+    border-radius: 10px;
+
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.section3-icon img {
+    width: 30px;
+    margin-top: 17px;
+}
+
+.section3-card p {
+    color: #141B41;
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.section3-btn {
+    width: 240px;
+    height: 60px;
+    cursor: pointer;
+    background-color: #446DF6;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 18px;
+}
+
+
+
+
+
+.section4 {
+    padding-top: 200px;
+    padding-bottom: 150px;
+}
+
+.section4-box {
+    width: 1150px;
+    height: 380px;
+
+    background-color: #5d7df3;
+
+    border-radius: 20px;
+
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+
+
+.section4-left {
+    padding-top: 60px;
+    padding-left: 60px;
+}
+
+.section4-left h2 {
+    color: white;
+    font-size: 45px;
+
+    margin-bottom: 25px;
+}
+
+.section4-left p {
+    color: white;
+
+    width: 400px;
+
+    font-size: 18px;
+    line-height: 28px;
+
+    margin-bottom: 40px;
+}
+
+
+
+.stores {
+    display: flex;
+    gap: 20px;
+}
+
+.store {
+    width: 150px;
+    height: 50px;
+    border-radius: 8px;
+}
+
+.store img {
+    width: 150px;
+}
+
+
+
+.section4-right {
+    position: relative;
+}
+
+.phones {
+    max-width: 1400px;
+    margin: auto;
+    position: absolute;
+    top: -80px;
+    left: -250px;
+}
+
+.phones img {
+    width: 550px;
+}
+
+
+
+
+.section5 {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.section5-top {
+    display: grid;
+    grid-template-columns: 800px 200px;
+    justify-content: space-between;
+}
+
+.section5-text h2 {
+    font-size: 50px;
+    color: #1D2554;
+
+    margin-bottom: 30px;
+}
+
+.section5-text p {
+    width: 700px;
+
+    color: gray;
+
+    line-height: 35px;
+    font-size: 20px;
+}
+
+.section5-buttons {
+    padding-top: 80px;
+}
+
+.btn-left {
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #f1f1f5;
+
+    font-size: 25px;
+
+    margin-right: 15px;
+}
+
+.btn-right {
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #4c6fff;
+    color: white;
+
+    font-size: 25px;
+}
+
+.section5 hr {
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    border: 1px solid #eeeeee;
+}
+
+.section5-profile {
+    display: grid;
+    grid-template-columns: 80px 200px;
+    gap: 25px;
+}
+
+
+
+.profile-img {
+    width: 80px;
+    height: 80px;
+
+    background-color: #e8e8e8;
+
+    border-radius: 50%;
+}
+
+.profile-img img {
+    width: 80px;
+    height: 80px;
+
+    border-radius: 50%;
+}
+
+.profile-text h3 {
+    color: #1D2554;
+    font-size: 32px;
+
+    margin-bottom: 5px;
+}
+
+.profile-text p {
+    color: gray;
+    font-size: 20px;
+}
+
+
+.section6 {
+    background-color: #141B41;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.section6-box {
+    width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 200px 1fr 220px;
+    align-items: center;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.menu {
+    text-align: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #E9ECF5;
+
+    font-size: 18px;
+
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.footer-btn {
+    text-align: right;
+    cursor: pointer;
+}
+
+.footer-btn button {
+    width: 180px;
+    height: 55px;
+    cursor: pointer;
+    background-color: #141B41;
+    color: white;
+
+    border: 1px solid #7f88b8;
+    border-radius: 8px;
+
+    font-size: 18px;
+}
+
+
+
+@media (max-width:550px){
+
+    
+
+    .header{
+        width:100%;
+        padding:20px;
+    }
+
+    .header__text{
+        display:none;
+    }
+
+    .header__button{
+        display:none;
+    }
+
+    .header__vector{
+        display: block;
+        width:30px;
+        height:30px;
+        margin-top:10px;
+    }
+    .tel{
+        align-items:center;
+        justify-content:center;
+        display: block;
+        padding-top:50px;
+        padding-bottom:50px;
+    }
+
+    .rost1__img{
+        display:none;
+    }
+    
+    
+
+    .section1{
+        display:block;
+        text-align:center;
+    }
+
+    .chap1{
+        width:100%;
+        padding-top:30px;
+    }
+
+    .chap1 h2{
+        font-size:35px;
+        line-height:50px;
+    }
+
+    .chap1 p{
+        font-size:20px;
+        line-height:30px;
+    }
+
+    .rost1{
+        width:100%;
+        height:auto;
+        margin:auto;
+    }
+
+    .rost1__img{
+        width:280px;
+    }
+
+    .section2{
+        padding-top:30px;
+        padding-bottom:30px;
+        flex-direction:column-reverse;
+    }
+
+    .container{
+        width:90%;
+    }
+
+    .quick-left{
+        padding-bottom:500px;
+        width:100%;
+        display:block;
+    }
+
+    .quick-right{
+        width:100%;
+        display:block;
+        text-align:center;
+        padding-top:20px;
+    }
+
+    .quick-right h2{
+        font-size:32px;
+    }
+
+    .map-bg{
+        width:100%;
+        height:auto;
+        background-size:100%;
+    }
+
+    .phone-image{
+        display:none;
+    }
+    
+
+
+    .step{
+        margin-bottom:40px;
+    }
+
+    .text-box{
+        width:100%;
+        margin-left:0;
+        margin-top:15px;
+    }
+
+    .icon-box{
+        margin:auto;
+    }
+
+    
+
+    .section3-text{
+        width:100%;
+        font-size:16px;
+    }
+
+    .section3-cards{
+        grid-template-columns:auto;
+    }
+
+    .section3-card{
+        width:270px;
+        margin:auto;
+    }
+
+    
+
+    .section4{
+        padding-top:50px;
+        padding-bottom:50px;
+    }
+
+    .section4-box{
+        width:90%;
+        height:auto;
+
+        grid-template-columns:auto;
+    }
+
+    .section4-left{
+        padding:30px;
+        text-align:center;
+    }
+
+    .section4-left h2{
+        font-size:35px;
+    }
+
+    .section4-left p{
+        width:100%;
+    }
+
+    .stores{
+        display:grid;
+        grid-template-columns:auto;
+        gap:15px;
+        justify-content:center;
+    }
+
+    .store{
+        margin:auto;
+    }
+
+    .section4-right{
+        position:static;
+    }
+
+    .phones{
+        position:static;
+        margin:auto;
+        text-align:center;
+    }
+
+    .phones img{
+        width:300px;
+    }
+
+
+
+    .section5{
+        padding-top:60px;
+        padding-bottom:60px;
+    }
+
+    .section5-top{
+        display:block;
+    }
+
+    .section5-text h2{
+        font-size:32px;
+        text-align:center;
+    }
+
+    .section5-text p{
+        width:100%;
+        text-align:center;
+        font-size:18px;
+        line-height:30px;
+    }
+
+    .section5-buttons{
+        padding-top:30px;
+        text-align:center;
+    }
+
+    .section5-profile{
+        display:block;
+        text-align:center;
+    }
+
+    .profile-img{
+        margin:auto;
+        margin-bottom:15px;
+    }
+
+    .profile-text h3{
+        font-size:26px;
+    }
+
+    .profile-text p{
+        font-size:18px;
+    }
+
+    
+
+    .section6-box{
+        width:100%;
+        display:block;
+        text-align:center;
+    }
+
+    .logo h2{
+        margin-bottom:25px;
+        font-size:35px;
+    }
+
+    .menu a{
+        display:block;
+        margin-bottom:20px;
+    }
+
+    .footer-btn{
+        text-align:center;
+        margin-top:25px;
+    }
+}
