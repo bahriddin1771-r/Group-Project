@@ -1,5 +1,5 @@
 *{
-    max-width: 1200px;
+    max-width: 1300px;
     margin: 0;
     padding: 0;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
@@ -149,4 +149,84 @@ header button p{
     font-size: 18px;
     font-weight: 500;
     color: #FFFFFF;
+}
+.section2{
+    margin-bottom: 100px;
+}
+.div12{
+    margin: 0px 40px;
+}
+.div12 h1{
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.div13{
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+.p2{
+    font-size: 16px;
+    font-weight: 400;
+    color: #555555;
+}
+.div13 button{
+    background-color: #24AB701A;
+    border-radius: 50px;
+    padding: 5px 25px;
+    border: none;
+}
+.div13 button h3{
+    font-size: 16px;
+    font-weight: 400;
+    color: #24AB70;
+}
+
+.div14{
+    display: flex;
+    gap: 20px;
+}
+.div15{
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 1px 1px 5px grey;
+}
+.img2 {
+    width: 100%;
+    height: 304px;
+}
+
+.div16{
+    padding: 20px 15px;
+}
+
+.p1 {
+    color: #62b59c;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.div16 h2 {
+    font-size: 23px;
+    font-weight: 500;
+    color: #292929;
+}
+
+.div17{
+    display: flex;
+    align-items: center;
+    margin-top: 23px;
+    gap: 15px;
+}
+
+.div17 p {
+    font-size: 15px;
+}
+
+.div18 {
+    border-left: 1px solid #ddd;
+    padding-left: 15px;
+    font-size: 17px;
 }
