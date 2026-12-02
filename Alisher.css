@@ -273,3 +273,68 @@ header button p{
     font-weight: 600;
     color: white;
 }
+
+
+
+
+.section4 {
+    padding-top: 20px;
+    padding-bottom: 70px;
+    justify-content: center;
+    display: flex;
+    gap: 70px;
+}
+
+.div21 {
+    width: 300px;
+    padding-top: 20px;
+    min-width: 400px;
+}
+
+.div21 h1 {
+    font-size: 48px;
+    line-height: 1.25;
+    color: #171d26;
+    font-weight: 600;
+    margin-bottom: 17px;
+}
+
+.div21 h1 span {
+    color: #35a77e;
+}
+
+.div21 p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+.div22 {
+    padding-top: 30px;
+}
+.div23 {
+    border: 1px solid #585858;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    padding: 0 20px;
+}
+
+.div24 {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 18px;
+    color: #0C1623;
+}
+
+.div23 p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1D263AE5;
+    padding-bottom: 28px;
+}
+
+.div24 img{
+    width: 30px;
+    height: 30px;
+}
