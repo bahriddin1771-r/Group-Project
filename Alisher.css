@@ -338,3 +338,53 @@ header button p{
     width: 30px;
     height: 30px;
 }
+.section5{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 120px;
+}
+.div25{
+    display: flex;
+    align-items: center;
+}
+.div25 img{
+    width: 520px;
+    height: 500px;
+}
+.div26{
+    padding-left: 120px;
+    height: 440px;
+    background-color: #24AB701A;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    right: 50px;
+    z-index: -1;
+    padding-right: 100px;
+}
+.div26 h1{
+    margin-bottom: 18px;
+    font-size: 37px;
+    font-weight: 500;
+}
+.div26 p{
+    font-size: 15px;
+    font-weight: 400;margin-bottom: 20px;
+}
+.div26 button{
+    margin-top: 10px;
+    background-color: #24AB70;
+    border-radius: 50px;
+    padding: 13px 25px;
+    border: none;
+}
+.div26 button span{
+    font-size: 15px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+
+
+
